@@ -10,7 +10,9 @@
 - マウス必須の画面を作らない
 - 素材を追加したら `ASSETS.md` に出どころとライセンスを書く
 - SEを追加・差し替えたら `python tools/pack_se.py` で `assets/se/se_data.js` を作り直す。音は必ず `src/sound.js` で鳴らす
+- 画像ファイルを直接読まない（`file://` + WebGLで止まる）。base64にまとめて読む
 - バグを直したら原因と直し方を `PITFALLS.md` に追記する
+- 動作確認は `node tools/smoke.js <demo|mining|bench>` で変更に関係する項目だけ流す。`all` は大きな変更のときだけ。確認用の処理は使い捨てにせず `tools/smoke.js` に足す
 - 製造（本番）はユーザーの指示があるまで始めない
 
 ## ファイル
@@ -23,6 +25,6 @@
 | `index.html` | 練習デモの入口 |
 | `mining-test.html` | 割り心地テストの入口 |
 | `assets/` | 画像（img）・効果音（se） |
-| `tools/` | 素材をまとめるスクリプト |
+| `tools/` | 素材をまとめるスクリプト・動作確認（`smoke.js`）・描画計測（`bench.html`） |
 | `data/` | 作物・調整値 |
 | `src/` | ゲーム本体 |

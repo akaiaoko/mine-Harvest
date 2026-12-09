@@ -9,7 +9,7 @@ window.UI = (function () {
   }
 
   // items: [{ label, onSelect, disabled }]
-  // opts: { title, width, onCancel, keepOpen }
+  // opts: { title, width, y, onCancel, keepOpen }  y を省くと画面中央
   class Menu {
     constructor(scene, opts, items) {
       this.scene = scene;
@@ -34,7 +34,8 @@ window.UI = (function () {
       const w = this.opts.width || 320;
       const titleH = this.opts.title ? 34 : 0;
       const h = titleH + this.items.length * lineH + 20;
-      const x = Math.round((960 - w) / 2), y = Math.round((540 - h) / 2);
+      const x = Math.round((960 - w) / 2);
+      const y = this.opts.y != null ? this.opts.y : Math.round((540 - h) / 2);
       const add = (o) => { o.setScrollFactor(0).setDepth(1000); this.objs.push(o); return o; };
       add(s.add.rectangle(0, 0, 960, 540, 0x000000, 0.35).setOrigin(0));
       add(s.add.rectangle(x, y, w, h, 0x2b2238, 0.95).setOrigin(0).setStrokeStyle(2, 0xf2d16b));
