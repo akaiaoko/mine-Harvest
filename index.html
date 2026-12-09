@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>鉱山牧場（仮） 練習デモ</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  #game { width: 100%; height: 100%; }
+</style>
+</head>
+<body>
+<div id="game"></div>
+<!-- file:// で動かすため、ES Modules と fetch は使わない（CLAUDE.md参照） -->
+<script src="vendor/phaser.min.js"></script>
+<script src="data/balance.js"></script>
+<script src="data/crops.js"></script>
+<script src="data/map.js"></script>
+<script src="src/input.js"></script>
+<script src="src/state.js"></script>
+<script src="src/textures.js"></script>
+<script src="src/ui.js"></script>
+<script src="src/scenes/title.js"></script>
+<script src="src/scenes/farm.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
