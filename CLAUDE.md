@@ -9,6 +9,7 @@
 - 入力は必ず `src/input.js` を通す（キーボードとゲームパッドの両対応を崩さない）
 - マウス必須の画面を作らない
 - 素材を追加したら `ASSETS.md` に出どころとライセンスを書く
+- SEを追加・差し替えたら `python tools/pack_se.py` で `assets/se/se_data.js` を作り直す。音は必ず `src/sound.js` で鳴らす
 - バグを直したら原因と直し方を `PITFALLS.md` に追記する
 - 製造（本番）はユーザーの指示があるまで始めない
 
@@ -19,6 +20,9 @@
 | `ROADMAP.md` | 段階と完了条件 |
 | `PITFALLS.md` | バグ・原因・直し方 |
 | `ASSETS.md` | 素材の一覧・出どころ・ライセンス |
-| `index.html` | 入口 |
+| `index.html` | 練習デモの入口 |
+| `mining-test.html` | 割り心地テストの入口 |
+| `assets/` | 画像（img）・効果音（se） |
+| `tools/` | 素材をまとめるスクリプト |
 | `data/` | 作物・調整値 |
 | `src/` | ゲーム本体 |

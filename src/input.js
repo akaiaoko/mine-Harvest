@@ -13,6 +13,8 @@
     toolPrev:  { keys: ['KeyQ'],               pad: [4] },          // LB
     toolNext:  { keys: ['KeyR'],               pad: [5] },          // RB
     pause:     { keys: ['Escape'],             pad: [9] },          // Start
+    export:    { keys: ['KeyP'],               pad: [9] },          // Start（割り心地テスト：書き出し）
+    reset:     { keys: ['Backspace'],          pad: [8] },          // Back（割り心地テスト：初期値に戻す）
     tool1: { keys: ['Digit1'], pad: [] },
     tool2: { keys: ['Digit2'], pad: [] },
     tool3: { keys: ['Digit3'], pad: [] },

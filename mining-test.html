@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>割り心地テスト</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  #game { width: 100%; height: 100%; }
+</style>
+</head>
+<body>
+<div id="game"></div>
+<!-- file:// で動かすため、ES Modules と fetch は使わない（CLAUDE.md参照） -->
+<script src="vendor/phaser.min.js"></script>
+<script src="data/mining_feel.js"></script>
+<script src="assets/se/se_data.js"></script>
+<script src="src/input.js"></script>
+<script src="src/sound.js"></script>
+<script src="src/ui.js"></script>
+<script src="src/mining_test.js"></script>
+<script>
+  window.addEventListener('load', () => {
+    window.game = new Phaser.Game({
+      type: Phaser.AUTO, parent: 'game', width: 960, height: 540, pixelArt: true,
+      backgroundColor: '#000000',
+      scale: { mode: Phaser.Scale.FIT, autoCenter: Phaser.Scale.CENTER_BOTH },
+      audio: { noAudio: true },   // 音は src/sound.js で鳴らす
+      scene: [MiningTestScene],
+    });
+  });
+</script>
+</body>
+</html>
